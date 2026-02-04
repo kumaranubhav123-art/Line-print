@@ -1,1 +1,1 @@
-print("Hello, this is a simple line from CI/CD pipeline!")
+print("Hello,The Earth is Green Planet")
